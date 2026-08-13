@@ -1,0 +1,10 @@
+{
+  "name": "heropportunity",
+  "version": "1.0.0",
+  "description": "HerOpportunity - one trusted place to discover scholarships, jobs, funding, training and services made for women. Zero-dependency Node.js app.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  }
+}
